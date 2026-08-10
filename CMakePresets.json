@@ -1,0 +1,42 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "release-vcpkg",
+      "displayName": "Release (vcpkg Qt)",
+      "description": "Qt6 from vcpkg (qtbase built automatically)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": { "value": "x64", "strategy": "set" },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "C:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows"
+      }
+    },
+    {
+      "name": "release-qt-installer",
+      "displayName": "Release (Qt Installer)",
+      "description": "Qt6 from official Qt installer at C:/Qt/6.7.3/msvc2022_64",
+      "generator": "Visual Studio 17 2022",
+      "architecture": { "value": "x64", "strategy": "set" },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_PREFIX_PATH": "C:/Qt/6.7.3/msvc2022_64",
+        "CMAKE_TOOLCHAIN_FILE": "C:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release-vcpkg",
+      "configurePreset": "release-vcpkg",
+      "configuration": "Release"
+    },
+    {
+      "name": "release-qt-installer",
+      "configurePreset": "release-qt-installer",
+      "configuration": "Release"
+    }
+  ]
+}

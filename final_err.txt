@@ -1,0 +1,7 @@
+Input:   Test Clutch.csv
+Output:  final_output.csv
+Threads: 2  |  Delay: 1500ms
+
+
+668 URLs submitted. Waiting for all workers...
+[  1/668] Cheerfy -> https://www.es.cheerfy.com/                                  [  2/668] Chick Digital -> https://chickdigital.co.uk/                            [  3/668] Chirp -> https://chirp.io/                                              [  4/668] Chimpare -> https://chimpare.com                                        [  5/668] Chisei Analytics Ltd. -> https://www.chiseianalytics.ai                 [  6/668] Chit Chat Agency -> https://www.chitchatagency.com/                     [  7/668] CKM Analytix -> https://ckmanalytix.com/                                [  8/668] Civitas Fintech -> https://www.civitasfintech.com/                      [  9/668] Clarity Growth LTD -> https://claritygrowth.co.uk/                      [ 10/668] ClearBeacon -> https://clearbeacon.ai                                   

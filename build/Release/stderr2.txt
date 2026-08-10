@@ -1,0 +1,7 @@
+Input:   Test Clutch.csv
+Output:  test_output2.csv
+Threads: 1  |  Delay: 2000ms
+
+
+668 URLs submitted. Waiting for all workers...
+[  1/668] Cheerfy -> ERR: Blocked (HTTP 403)                                      [  2/668] Chick Digital -> ERR: Blocked (HTTP 403)                                [  3/668] Chimpare -> ERR: Blocked (HTTP 403)                                     [  4/668] Chirp -> ERR: Blocked (HTTP 403)                                        

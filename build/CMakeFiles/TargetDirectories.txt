@@ -1,0 +1,3 @@
+D:/scrapper/build/CMakeFiles/scrapper.dir
+D:/scrapper/build/CMakeFiles/ALL_BUILD.dir
+D:/scrapper/build/CMakeFiles/ZERO_CHECK.dir

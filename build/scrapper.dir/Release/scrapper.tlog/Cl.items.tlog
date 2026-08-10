@@ -1,0 +1,10 @@
+D:\scrapper\src\main.cpp;D:\scrapper\build\scrapper.dir\Release\main.obj
+D:\scrapper\src\csv_reader.cpp;D:\scrapper\build\scrapper.dir\Release\csv_reader.obj
+D:\scrapper\src\xlsx_reader.cpp;D:\scrapper\build\scrapper.dir\Release\xlsx_reader.obj
+D:\scrapper\src\clutch_scraper.cpp;D:\scrapper\build\scrapper.dir\Release\clutch_scraper.obj
+D:\scrapper\src\general_scraper.cpp;D:\scrapper\build\scrapper.dir\Release\general_scraper.obj
+D:\scrapper\src\topdoctors_scraper.cpp;D:\scrapper\build\scrapper.dir\Release\topdoctors_scraper.obj
+D:\scrapper\src\output_writer.cpp;D:\scrapper\build\scrapper.dir\Release\output_writer.obj
+D:\scrapper\src\scraper_thread.cpp;D:\scrapper\build\scrapper.dir\Release\scraper_thread.obj
+D:\scrapper\src\main_window.cpp;D:\scrapper\build\scrapper.dir\Release\main_window.obj
+D:\scrapper\build\scrapper_autogen\mocs_compilation_Release.cpp;D:\scrapper\build\scrapper.dir\Release\mocs_compilation_Release.obj

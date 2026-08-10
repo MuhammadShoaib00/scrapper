@@ -1,0 +1,9 @@
+Input:   Test Clutch.csv
+Output:  out2.csv
+Threads: 1  |  Delay: 1000ms
+
+
+668 URLs submitted. Waiting for all workers...
+
+[debug] Saved first unmatched HTML to debug_page.html (120936 bytes)
+[  1/668] Cheerfy -> ERR: Website not found on profile                            [  2/668] Chick Digital -> ERR: Website not found on profile                      [  3/668] Chimpare -> ERR: Website not found on profile                           [  4/668] Chirp -> ERR: Website not found on profile                              

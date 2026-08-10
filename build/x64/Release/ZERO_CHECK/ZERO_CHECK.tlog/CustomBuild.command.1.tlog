@@ -1,0 +1,10 @@
+^D:\SCRAPPER\BUILD\CMAKEFILES\56637DD467FE477DB23BB0E8BC60B690\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/scrapper -BD:/scrapper/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/scrapper/build/scrapper.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

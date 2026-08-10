@@ -1,0 +1,11 @@
+{
+  "name": "scrapper",
+  "version": "2.0.0",
+  "dependencies": [
+    {
+      "name": "curl",
+      "features": ["ssl", "brotli"]
+    },
+    "nlohmann-json"
+  ]
+}

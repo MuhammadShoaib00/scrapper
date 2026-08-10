@@ -1,0 +1,257 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 66942d7f989bc8ccc566c82882c189fce51160cb6742a4d8fa2985772d83faec
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a950531c9064d57fd53ccc4976a8f613676bf81090d6758c370a6af4629656b8
+Status: install ok installed
+
+Package: zlib
+Version: 1.3.2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 88a1af3204801cd14fa2cf5d0fae2d06ebc4519a563e086cadd56d513daff0a5
+Description: A compression library
+Status: install ok installed
+
+Package: brotli
+Version: 1.2.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 30b2c0eb74f9a84bb21606a1ab458bd4285fcba5b5b74fc6fac93f0ea84d4837
+Description: a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling.
+Status: install ok installed
+
+Package: curl
+Version: 8.20.0
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d6eece76a17bd5c256bb70dd209e32c95f930fa96320310cba4d376574766686
+Description: A library for transferring data with URLs
+Default-Features: non-http, ssl
+Status: install ok installed
+
+Package: curl
+Feature: brotli
+Depends: brotli
+Architecture: x64-windows
+Multi-Arch: same
+Description: brotli support (brotli)
+Status: install ok installed
+
+Package: curl
+Feature: non-http
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enables protocols beyond HTTP/HTTPS/HTTP2/HTTP3
+Status: install ok installed
+
+Package: curl
+Feature: ssl
+Architecture: x64-windows
+Multi-Arch: same
+Description: Default SSL / TLS implementation.
+Status: install ok installed
+
+Package: curl
+Feature: sspi
+Architecture: x64-windows
+Multi-Arch: same
+Description: SSPI support
+Status: install ok installed
+
+Package: zstd
+Version: 1.5.7
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 165eef8ec09c1cebe1dab6ebee72faf2165726237c2d912e524adcc72a1448fc
+Description: Zstandard - Fast real-time compression algorithm
+Status: purge ok not-installed
+
+Package: sqlite3
+Version: 3.53.1
+Port-Version: 2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 30f4ca90f6d71cbfa98137d628c60a3237f97a332847932c1803965fda376b14
+Description: SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+Default-Features: json1
+Status: purge ok not-installed
+
+Package: sqlite3
+Feature: json1
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable JSON functionality for sqlite3
+Status: purge ok not-installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 86f06ac6a2c8fbe0b6bb1eb9e6943f804cf64a9cf4ea62efdadff35b6cacd652
+Status: purge ok not-installed
+
+Package: openssl
+Version: 3.6.2
+Depends: vcpkg-cmake, vcpkg-cmake-config, vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 1c4dc083cc2ff68bb1f221440251f1643cd15d4ba74a823549d83cfc6324bcd2
+Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Status: purge ok not-installed
+
+Package: lz4
+Version: 1.10.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: dc54dbf6bfbce1ba195f8b086f1fa29566854a6cf0c2287fca6139ccf1abc0d0
+Description: Lossless compression algorithm, providing compression speed at 400 MB/s per core.
+Status: purge ok not-installed
+
+Package: vcpkg-tool-meson
+Version: 1.9.0
+Port-Version: 7
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 60c0c5c099fc90071947381fa46ace167f2671d2e368aa191322122c548b4734
+Description: Meson build system
+Status: purge ok not-installed
+
+Package: libpq
+Version: 18.3
+Port-Version: 2
+Depends: vcpkg-cmake-get-vars, vcpkg-tool-meson
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c112e023c6741bd3f17cfd2dd3deca7cac3c3c796bd01f5622772effe6fabbee
+Description: The official database access API of postgresql
+Default-Features: lz4, openssl, zlib
+Status: purge ok not-installed
+
+Package: libpq
+Feature: lz4
+Depends: lz4
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use lz4
+Status: purge ok not-installed
+
+Package: libpq
+Feature: openssl
+Depends: openssl
+Architecture: x64-windows
+Multi-Arch: same
+Description: support for encrypted client connections and random number generation on platforms that do not have "/dev/urandom" (except windows)
+Status: purge ok not-installed
+
+Package: libpq
+Feature: zlib
+Depends: zlib
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use zlib
+Status: purge ok not-installed
+
+Package: libpng
+Version: 1.6.58
+Depends: vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 1d2fcb7139939ae08d586019c11b62947019c116f4bdbd9a04834508b4585bb2
+Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files
+Status: purge ok not-installed
+
+Package: pcre2
+Version: 10.47
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 3da9a78fcbdd4a0626f1bf799dc04717bbb7115895457284ccc512444fd5865f
+Description: Regular Expression pattern matching using the same syntax and semantics as Perl 5.
+Default-Features: platform-default-features
+Status: purge ok not-installed
+
+Package: pcre2
+Feature: jit
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable support for Just-In-Time compiling regex matchers
+Status: purge ok not-installed
+
+Package: pcre2
+Feature: platform-default-features
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable default features
+Status: purge ok not-installed
+
+Package: egl-registry
+Version: 2025-05-27
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c624651e5db668db06cda9463c9413fd931d6798d76383ce386d52d3c71ed2a6
+Description: EGL API and Extension Registry
+Status: purge ok not-installed
+
+Package: opengl-registry
+Version: 2026-01-26
+Depends: egl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: dff4c5d7d4e80f0d37f741dc2f8c284ae5174e4a3dda5c733ad80c713ad63530
+Description: OpenGL, OpenGL ES, and OpenGL ES-SC API and Extension Registry
+Status: purge ok not-installed
+
+Package: opengl
+Version: 2022-12-04
+Port-Version: 3
+Depends: opengl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: bf74c0d6baf74c967e404cf09690aea1dfb1b0bd010d29626cd7487e5965dfca
+Description: Open Graphics Library (OpenGL)[3][4][5] is a cross-language, cross-platform application programming interface (API) for rendering 2D and 3D vector graphics.
+Status: purge ok not-installed
+
+Package: libjpeg-turbo
+Version: 3.1.4.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9a797c332ef141a8c1dfa29834bb4cdd080897bd16db6af7d4db194606c2e94b
+Description: libjpeg-turbo is a JPEG image codec that uses SIMD instructions (MMX, SSE2, NEON, AltiVec) to accelerate baseline JPEG compression and decompression on x86, x86-64, ARM, and PowerPC systems.
+Status: purge ok not-installed
+
+Package: vcpkg-make
+Version: 2026-01-01
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 210978886f618436a93995ff630a7217ed83f7ab94f455f1ea4d1f1c6de46158
+Status: purge ok not-installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a2893818677ce93e6cb63f9364d1781f568490ac0e7c08029216ebe37c9cf9dd
+Description: JSON for Modern C++
+Status: install ok installed
+
